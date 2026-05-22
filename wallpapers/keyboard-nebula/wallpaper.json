@@ -1,0 +1,18 @@
+{
+  "id": "keyboard-nebula",
+  "title": "Keyboard Nebula",
+  "author": "Vhuk`s WE",
+  "description": "A key-reactive nebula where global keyboard input paints stars and mouse position bends the flow.",
+  "accent": "#ff6bd6",
+  "settings": [
+    { "id": "star-count", "label": "Star count", "type": "range", "default": 220, "min": 80, "max": 420 },
+    { "id": "flow-speed", "label": "Flow speed", "type": "range", "default": 55, "min": 0, "max": 120 },
+    { "id": "palette", "label": "Palette", "type": "select", "default": "nova", "options": [
+      { "value": "nova", "label": "Nova" },
+      { "value": "ice", "label": "Ice" },
+      { "value": "solar", "label": "Solar" }
+    ] },
+    { "id": "mouse-warp", "label": "Mouse warp", "type": "boolean", "default": true },
+    { "id": "show-keys", "label": "Show pressed keys", "type": "boolean", "default": true }
+  ]
+}

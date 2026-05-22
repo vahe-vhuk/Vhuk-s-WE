@@ -1,0 +1,21 @@
+{
+  "id": "media-showcase",
+  "title": "Media Showcase",
+  "author": "Vhuk`s WE",
+  "description": "A flexible photo, GIF, video, or audio wallpaper surface.",
+  "accent": "#4f8cff",
+  "settings": [
+    { "id": "media-file", "label": "Media file", "type": "file", "default": "", "filter": "Media (*.mp4 *.webm *.mov *.mp3 *.wav *.ogg *.png *.jpg *.jpeg *.gif);;All files (*.*)" },
+    { "id": "fit", "label": "Fit", "type": "select", "default": "cover", "options": [
+      { "value": "cover", "label": "Cover" },
+      { "value": "contain", "label": "Contain" },
+      { "value": "stretch", "label": "Stretch" }
+    ] },
+    { "id": "background-color", "label": "Background color", "type": "color", "default": "#050914" },
+    { "id": "overlay-tint", "label": "Overlay tint", "type": "color", "default": "#4f8cff" },
+    { "id": "tint-strength", "label": "Tint strength", "type": "range", "default": 20, "min": 0, "max": 80 },
+    { "id": "blur", "label": "Blur", "type": "range", "default": 0, "min": 0, "max": 24 },
+    { "id": "output-volume", "label": "Output sound volume", "type": "range", "default": 70, "min": 0, "max": 100 }
+  ]
+}
+

@@ -1,0 +1,42 @@
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  color: #dfffd5;
+  background: #06100d;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#scene {
+  position: fixed;
+  inset: 0;
+}
+
+.readout {
+  position: fixed;
+  left: 5vw;
+  top: 6vh;
+  pointer-events: none;
+  text-shadow: 0 0 24px rgba(139, 224, 95, 0.45);
+}
+
+.label {
+  color: #8be05f;
+  font-size: clamp(12px, 1vw, 18px);
+  font-weight: 700;
+}
+
+#metric {
+  margin-top: 6px;
+  font-size: clamp(44px, 7vw, 118px);
+  font-weight: 700;
+  line-height: 1;
+}
+
+html.vhuk-paused #scene,
+html.vhuk-paused .readout {
+  opacity: 0.72;
+}
+

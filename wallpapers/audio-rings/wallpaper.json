@@ -1,0 +1,17 @@
+{
+  "id": "audio-rings",
+  "title": "Audio Rings",
+  "author": "Vhuk`s WE",
+  "description": "Microphone-reactive rings with optional test tone output.",
+  "accent": "#ff5fd2",
+  "settings": [
+    { "id": "ring-color", "label": "Ring color", "type": "color", "default": "#ff5fd2" },
+    { "id": "background-color", "label": "Background color", "type": "color", "default": "#080712" },
+    { "id": "microphone", "label": "Microphone input", "type": "boolean", "default": true },
+    { "id": "sensitivity", "label": "Sensitivity", "type": "range", "default": 70, "min": 10, "max": 180 },
+    { "id": "ring-count", "label": "Ring count", "type": "integer", "default": 7, "min": 3, "max": 16 },
+    { "id": "test-tone", "label": "Output test tone", "type": "boolean", "default": false },
+    { "id": "output-volume", "label": "Output sound volume", "type": "range", "default": 20, "min": 0, "max": 100 }
+  ]
+}
+

@@ -1,0 +1,16 @@
+{
+  "id": "neon-matrix",
+  "title": "Neon Matrix",
+  "author": "Vhuk`s WE",
+  "description": "Layered code rain with configurable glyph density and glow.",
+  "accent": "#00ff9d",
+  "settings": [
+    { "id": "glyph-color", "label": "Glyph color", "type": "color", "default": "#00ff9d" },
+    { "id": "background-color", "label": "Background color", "type": "color", "default": "#020806" },
+    { "id": "density", "label": "Density", "type": "range", "default": 70, "min": 20, "max": 140 },
+    { "id": "fall-speed", "label": "Fall speed", "type": "range", "default": 65, "min": 0, "max": 140 },
+    { "id": "glow", "label": "Glow", "type": "range", "default": 55, "min": 0, "max": 100 },
+    { "id": "message", "label": "Overlay message", "type": "text", "default": "VHUK`S WE" }
+  ]
+}
+

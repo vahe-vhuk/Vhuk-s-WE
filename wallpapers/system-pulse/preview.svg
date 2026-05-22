@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <rect width="320" height="180" fill="#06100d"/>
+  <g stroke="#8be05f" stroke-opacity=".12">
+    <path d="M0 36h320M0 72h320M0 108h320M0 144h320M40 0v180M80 0v180M120 0v180M160 0v180M200 0v180M240 0v180M280 0v180"/>
+  </g>
+  <text x="22" y="58" fill="#8be05f" font-size="13" font-family="Segoe UI,Arial" font-weight="700">VHUK WE NODE</text>
+  <text x="22" y="112" fill="#dfffd5" font-size="48" font-family="Segoe UI,Arial" font-weight="700">54.2</text>
+  <g fill="rgba(7,22,17,.65)" stroke="#8be05f" stroke-opacity=".45">
+    <rect x="170" y="32" width="118" height="36"/><rect x="170" y="82" width="118" height="36"/><rect x="170" y="132" width="118" height="28"/>
+  </g>
+  <path d="M178 55c18-20 30 17 44-2s28-12 52 1" stroke="#8be05f" fill="none"/>
+  <path d="M178 104c18 15 29-20 44-2s30 9 54-1" stroke="#8be05f" fill="none"/>
+</svg>
+

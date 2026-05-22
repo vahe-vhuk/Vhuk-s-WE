@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vhuk`s WE Wallpaper Creator Guide</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #071018;
+      --panel: #0c1823;
+      --panel-2: #101f2d;
+      --line: #203547;
+      --text: #eef7ff;
+      --muted: #9db3c4;
+      --cyan: #35d5ff;
+      --green: #55f0a8;
+      --pink: #ff5f9f;
+      --yellow: #ffd56a;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 18% 8%, rgba(53, 213, 255, 0.18), transparent 30rem),
+        radial-gradient(circle at 84% 18%, rgba(255, 95, 159, 0.14), transparent 28rem),
+        linear-gradient(135deg, #071018, #0b121d 50%, #090d14);
+      color: var(--text);
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.58;
+    }
+
+    main {
+      width: min(1160px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 40px 0 64px;
+    }
+
+    header {
+      display: grid;
+      gap: 18px;
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(12, 24, 35, 0.78);
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.28);
+    }
+
+    h1, h2, h3 { line-height: 1.1; margin: 0; }
+    h1 { font-size: clamp(2rem, 5vw, 4.6rem); letter-spacing: 0; }
+    h2 { margin-top: 34px; font-size: clamp(1.45rem, 3vw, 2.2rem); }
+    h3 { margin-top: 22px; font-size: 1.05rem; color: var(--green); }
+    p { margin: 10px 0 0; color: var(--muted); }
+    a { color: var(--cyan); }
+
+    .tagline {
+      max-width: 760px;
+      font-size: 1.08rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: rgba(16, 31, 45, 0.78);
+      padding: 18px;
+    }
+
+    code, pre {
+      font-family: "Cascadia Mono", Consolas, monospace;
+    }
+
+    code {
+      color: var(--yellow);
+      background: rgba(255, 213, 106, 0.1);
+      border-radius: 5px;
+      padding: 0.1rem 0.3rem;
+    }
+
+    pre {
+      overflow: auto;
+      margin: 16px 0 0;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #050a10;
+      color: #dff5ff;
+      font-size: 0.9rem;
+      line-height: 1.48;
+    }
+
+    .accent {
+      color: var(--green);
+    }
+
+    .steps {
+      display: grid;
+      gap: 12px;
+      margin-top: 16px;
+      counter-reset: step;
+    }
+
+    .step {
+      position: relative;
+      padding: 16px 16px 16px 54px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: rgba(12, 24, 35, 0.72);
+    }
+
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 16px;
+      top: 16px;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, var(--cyan), var(--green));
+      color: #061017;
+      font-weight: 800;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 14px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: rgba(53, 213, 255, 0.1);
+      color: var(--text);
+    }
+
+    tr:last-child td { border-bottom: 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Build Modern Wallpapers For <span class="accent">Vhuk`s WE</span></h1>
+      <p class="tagline">A wallpaper can be a single HTML file with embedded CSS and JavaScript. Add a small <code>wallpaper.json</code> only when you want title, preview color, and live settings in the control panel.</p>
+    </header>
+
+    <section>
+      <h2>Folder Shape</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Single-file wallpaper</h3>
+          <pre><code>my-wallpaper/
+  index.html</code></pre>
+          <p>Fastest way to test. Put CSS in <code>&lt;style&gt;</code> and JavaScript in <code>&lt;script&gt;</code>.</p>
+        </div>
+        <div class="card">
+          <h3>Configurable wallpaper</h3>
+          <pre><code>my-wallpaper/
+  index.html
+  wallpaper.json
+  preview.svg</code></pre>
+          <p>Use this when you want sliders, colors, toggles, media paths, or other settings in the UI.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Workflow</h2>
+      <div class="steps">
+        <div class="step">Create a folder anywhere on disk and add an <code>index.html</code> file.</div>
+        <div class="step">Design for full-screen use: <code>html</code>, <code>body</code>, and your canvas/video layers should fill <code>100vw</code> by <code>100vh</code>.</div>
+        <div class="step">Use <code>window.vhukWE.wallpaperSettings</code> for initial settings and listen for <code>vhuk:settings</code> for live changes.</div>
+        <div class="step">Open Vhuk`s WE, click <code>Add Folder</code>, select the folder, then double-click the wallpaper to apply it.</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Runtime API</h2>
+      <table>
+        <tr><th>Name</th><th>Use</th></tr>
+        <tr><td><code>window.vhukWE.monitor</code></td><td>Current display geometry and DPI data.</td></tr>
+        <tr><td><code>window.vhukWE.wallpaperSettings</code></td><td>Current custom settings from <code>wallpaper.json</code>.</td></tr>
+        <tr><td><code>window.vhukWE.fileUrl(path)</code></td><td>Convert a Windows media path into a safe <code>file:///</code> URL.</td></tr>
+        <tr><td><code>window.vhukWE.volume()</code></td><td>Global app volume from 0.0 to 1.0.</td></tr>
+        <tr><td><code>vhuk:settings</code></td><td>Event fired immediately when the user edits a wallpaper setting.</td></tr>
+        <tr><td><code>vhuk:pause</code></td><td>Event fired when the engine pauses or resumes the wallpaper.</td></tr>
+        <tr><td><code>vhuk:pointer</code></td><td>Global mouse position with local coordinates, normalized coordinates, and <code>inside</code>.</td></tr>
+        <tr><td><code>vhuk:keyboard</code></td><td>Global key down/up event when keyboard interaction is enabled in app settings.</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Setting Types</h2>
+      <p>Supported types: <code>boolean</code>, <code>range</code>, <code>number</code>, <code>integer</code>, <code>color</code>, <code>select</code>, <code>file</code>, <code>directory</code>, <code>textarea</code>, <code>password</code>, <code>info</code>, and <code>text</code>.</p>
+      <pre><code>{
+  "id": "modern-neon",
+  "title": "Modern Neon",
+  "author": "Your Name",
+  "description": "Single HTML animated wallpaper",
+  "accent": "#35d5ff",
+  "settings": [
+    { "id": "speed", "label": "Speed", "type": "range", "default": 55, "min": 0, "max": 120 },
+    { "id": "accent", "label": "Accent", "type": "color", "default": "#35d5ff" },
+    { "id": "show-title", "label": "Show title", "type": "boolean", "default": true },
+    { "id": "media-file", "label": "Media file", "type": "file", "default": "", "filter": "Media (*.mp4 *.webm *.mp3 *.wav *.png *.jpg *.gif);;All files (*.*)" },
+    { "id": "fit", "label": "Media fit", "type": "select", "default": "cover", "options": [
+      { "value": "cover", "label": "Cover" },
+      { "value": "contain", "label": "Contain" },
+      { "value": "stretch", "label": "Stretch" }
+    ] }
+  ]
+}</code></pre>
+    </section>
+
+    <section>
+      <h2>Single HTML Starter</h2>
+      <pre><code>&lt;!doctype html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+  &lt;style&gt;
+    html, body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #050914;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+    canvas, .media {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+    }
+    .media {
+      object-fit: cover;
+      opacity: 0.35;
+      pointer-events: none;
+    }
+    .title {
+      position: fixed;
+      left: 4vw;
+      bottom: 5vh;
+      color: white;
+      font-size: clamp(32px, 8vw, 110px);
+      font-weight: 800;
+      letter-spacing: 0;
+      text-shadow: 0 0 28px rgba(53, 213, 255, 0.55);
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;canvas id="scene"&gt;&lt;/canvas&gt;
+  &lt;div class="title" id="title"&gt;VWE&lt;/div&gt;
+  &lt;script&gt;
+    const canvas = document.getElementById("scene");
+    const ctx = canvas.getContext("2d");
+    const title = document.getElementById("title");
+    let width = 0;
+    let height = 0;
+    let ratio = 1;
+    let time = 0;
+    let last = performance.now();
+    let paused = Boolean(window.vhukWE &amp;&amp; window.vhukWE.isPaused());
+    let settings = Object.assign({
+      speed: 55,
+      accent: "#35d5ff",
+      "show-title": true,
+      "media-file": "",
+      fit: "cover"
+    }, window.vhukWE ? window.vhukWE.wallpaperSettings : {});
+
+    function setting(key, fallback) {
+      return settings[key] ?? fallback;
+    }
+
+    function rgba(hex, alpha) {
+      const value = String(hex || "#ffffff").replace("#", "");
+      const full = value.length === 3 ? value.split("").map((c) =&gt; c + c).join("") : value;
+      const number = parseInt(full, 16);
+      return `rgba(${(number &gt;&gt; 16) &amp; 255},${(number &gt;&gt; 8) &amp; 255},${number &amp; 255},${alpha})`;
+    }
+
+    function resize() {
+      ratio = Math.min(window.devicePixelRatio || 1, 2);
+      width = window.innerWidth;
+      height = window.innerHeight;
+      canvas.width = Math.floor(width * ratio);
+      canvas.height = Math.floor(height * ratio);
+      canvas.style.width = `${width}px`;
+      canvas.style.height = `${height}px`;
+      ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    }
+
+    function draw(now) {
+      const dt = Math.min(0.05, (now - last) / 1000);
+      last = now;
+      if (!paused) {
+        time += dt * (Number(setting("speed", 55)) / 55);
+      }
+
+      const accent = setting("accent", "#35d5ff");
+      const bg = ctx.createLinearGradient(0, 0, width, height);
+      bg.addColorStop(0, "#050914");
+      bg.addColorStop(0.5, "#0a1b2d");
+      bg.addColorStop(1, "#120816");
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, width, height);
+
+      for (let i = 0; i &lt; 42; i += 1) {
+        const x = (i * 97 + time * 48) % (width + 180) - 90;
+        const y = height * (0.18 + ((i * 37) % 72) / 100);
+        const radius = 36 + ((i * 19) % 90);
+        ctx.strokeStyle = rgba(accent, 0.06 + (i % 5) * 0.035);
+        ctx.lineWidth = 1 + (i % 4);
+        ctx.beginPath();
+        ctx.arc(x, y + Math.sin(time + i) * 34, radius, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+
+      title.style.display = setting("show-title", true) ? "block" : "none";
+      title.style.color = accent;
+      requestAnimationFrame(draw);
+    }
+
+    window.addEventListener("resize", resize);
+    window.addEventListener("vhuk:pause", (event) =&gt; {
+      paused = Boolean(event.detail.paused);
+    });
+    window.addEventListener("vhuk:settings", (event) =&gt; {
+      settings = Object.assign(settings, event.detail.wallpaperSettings || {});
+    });
+    window.addEventListener("vhuk:pointer", (event) =&gt; {
+      // event.detail.x, y, normalizedX, normalizedY, inside
+    });
+    window.addEventListener("vhuk:keyboard", (event) =&gt; {
+      // event.detail.type is "keydown" or "keyup"; event.detail.key is the key name
+    });
+
+    resize();
+    requestAnimationFrame(draw);
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+    </section>
+
+    <section>
+      <h2>Audio, Microphone, And Media</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Media files</h3>
+          <p>For user-selected media paths, call <code>window.vhukWE.fileUrl(path)</code> before assigning <code>src</code>. Respect <code>vhuk:pause</code> by pausing video/audio when the engine pauses.</p>
+        </div>
+        <div class="card">
+          <h3>Output sound</h3>
+          <p>Use <code>window.vhukWE.volume()</code> and your own setting volume together. Always allow zero: use <code>settings.volume ?? 50</code>, not <code>settings.volume || 50</code>.</p>
+        </div>
+        <div class="card">
+          <h3>Microphone</h3>
+          <p>Use <code>navigator.mediaDevices.getUserMedia({ audio: true })</code> only when a user setting enables it. Stop tracks when the setting turns off.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

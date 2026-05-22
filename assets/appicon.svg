@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="22" y1="20" x2="238" y2="236" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0b1520"/>
+      <stop offset="0.52" stop-color="#11162b"/>
+      <stop offset="1" stop-color="#1a0b20"/>
+    </linearGradient>
+    <linearGradient id="v" x1="34" y1="56" x2="116" y2="202" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35d5ff"/>
+      <stop offset="1" stop-color="#55f0a8"/>
+    </linearGradient>
+    <linearGradient id="w" x1="75" y1="198" x2="174" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#55f0a8"/>
+      <stop offset="1" stop-color="#ffdd6e"/>
+    </linearGradient>
+    <linearGradient id="e" x1="148" y1="64" x2="226" y2="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff5f9f"/>
+      <stop offset="1" stop-color="#7c5cff"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="14" y="14" width="228" height="228" rx="52" fill="url(#bg)"/>
+  <path d="M42 60 82 198 120 60 104 60 82 143 60 60z" fill="url(#v)" opacity="0.96" filter="url(#glow)"/>
+  <path d="M88 198 119 76 139 150 166 76 198 198 178 198 162 126 144 198 128 198 113 126 98 198z" fill="url(#w)" opacity="0.94" filter="url(#glow)"/>
+  <path d="M164 62h50l-9 19h-26l-7 28h29l-8 18h-26l-8 31h40l-9 20h-62z" fill="url(#e)" opacity="0.96" filter="url(#glow)"/>
+  <path d="M36 206c42 18 96 23 168 8" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="64" cy="58" r="4" fill="#ffffff" fill-opacity="0.7"/>
+  <circle cx="194" cy="178" r="5" fill="#ffffff" fill-opacity="0.55"/>
+</svg>

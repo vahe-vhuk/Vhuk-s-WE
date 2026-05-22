@@ -1,0 +1,15 @@
+{
+  "id": "cursor-gravity",
+  "title": "Cursor Gravity",
+  "author": "Vhuk`s WE",
+  "description": "A responsive field of particles pulled by the live desktop cursor with keyboard shockwaves.",
+  "accent": "#6fffe9",
+  "settings": [
+    { "id": "particle-count", "label": "Particle count", "type": "range", "default": 160, "min": 60, "max": 320 },
+    { "id": "gravity", "label": "Cursor gravity", "type": "range", "default": 65, "min": 0, "max": 140 },
+    { "id": "trail", "label": "Trail length", "type": "range", "default": 32, "min": 4, "max": 80 },
+    { "id": "accent-color", "label": "Accent color", "type": "color", "default": "#6fffe9" },
+    { "id": "keyboard-bursts", "label": "Keyboard shockwaves", "type": "boolean", "default": true },
+    { "id": "show-cursor-glow", "label": "Show cursor glow", "type": "boolean", "default": true }
+  ]
+}

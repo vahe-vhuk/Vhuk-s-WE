@@ -1,0 +1,20 @@
+{
+  "id": "retro-sunset",
+  "title": "Retro Sunset",
+  "author": "Vhuk`s WE",
+  "description": "A synthwave road under a striped sunset.",
+  "accent": "#ff4f8b",
+  "settings": [
+    { "id": "accent-color", "label": "Accent color", "type": "color", "default": "#ff4f8b" },
+    { "id": "road-speed", "label": "Road speed", "type": "range", "default": 75, "min": 0, "max": 140 },
+    { "id": "sun-size", "label": "Sun size", "type": "range", "default": 100, "min": 50, "max": 150 },
+    { "id": "media-file", "label": "Overlay media", "type": "file", "default": "", "filter": "Media (*.mp4 *.webm *.mov *.mp3 *.wav *.ogg *.png *.jpg *.jpeg *.gif);;All files (*.*)" },
+    { "id": "media-fit", "label": "Media fit", "type": "select", "default": "cover", "options": [
+      { "value": "cover", "label": "Cover" },
+      { "value": "contain", "label": "Contain" },
+      { "value": "stretch", "label": "Stretch" }
+    ] },
+    { "id": "media-opacity", "label": "Media opacity", "type": "range", "default": 35, "min": 0, "max": 100 },
+    { "id": "output-volume", "label": "Output sound volume", "type": "range", "default": 60, "min": 0, "max": 100 }
+  ]
+}

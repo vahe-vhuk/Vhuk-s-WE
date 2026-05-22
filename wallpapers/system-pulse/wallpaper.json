@@ -1,0 +1,16 @@
+{
+  "id": "system-pulse",
+  "title": "System Pulse",
+  "author": "Vhuk`s WE",
+  "description": "A clean animated diagnostics wall with charts and scanner lines.",
+  "accent": "#8be05f",
+  "settings": [
+    { "id": "accent-color", "label": "Accent color", "type": "color", "default": "#8be05f" },
+    { "id": "panel-count", "label": "Panel count", "type": "range", "default": 9, "min": 3, "max": 18 },
+    { "id": "scan-speed", "label": "Scan speed", "type": "range", "default": 80, "min": 0, "max": 180 },
+    { "id": "show-metric", "label": "Show metric", "type": "boolean", "default": true },
+    { "id": "microphone", "label": "Microphone analyzer", "type": "boolean", "default": false },
+    { "id": "tone-enabled", "label": "Self sound tone", "type": "boolean", "default": false },
+    { "id": "output-volume", "label": "Output sound volume", "type": "range", "default": 25, "min": 0, "max": 100 }
+  ]
+}

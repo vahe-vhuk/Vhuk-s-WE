@@ -1,0 +1,15 @@
+{
+  "id": "particle-ocean",
+  "title": "Particle Ocean",
+  "author": "Vhuk`s WE",
+  "description": "A calm field of connected blue particles with reactive drift.",
+  "accent": "#4ac7ff",
+  "settings": [
+    { "id": "accent-color", "label": "Accent color", "type": "color", "default": "#4ac7ff" },
+    { "id": "particle-density", "label": "Particle density", "type": "range", "default": 72, "min": 20, "max": 140 },
+    { "id": "link-distance", "label": "Link distance", "type": "range", "default": 135, "min": 60, "max": 220 },
+    { "id": "pointer-force", "label": "Pointer force", "type": "range", "default": 60, "min": 0, "max": 140 },
+    { "id": "wave-sound", "label": "Ambient synth sound", "type": "boolean", "default": false },
+    { "id": "output-volume", "label": "Output sound volume", "type": "range", "default": 30, "min": 0, "max": 100 }
+  ]
+}

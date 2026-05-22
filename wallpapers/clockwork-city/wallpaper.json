@@ -1,0 +1,19 @@
+{
+  "id": "clockwork-city",
+  "title": "Clockwork City",
+  "author": "Vhuk`s WE",
+  "description": "A night skyline with animated mechanical clock rings.",
+  "accent": "#ffb84d",
+  "settings": [
+    { "id": "accent-color", "label": "Accent color", "type": "color", "default": "#ffb84d" },
+    { "id": "show-clock", "label": "Show desktop clock", "type": "boolean", "default": true },
+    { "id": "clock-format", "label": "Clock format", "type": "select", "default": "24h", "options": [
+      { "value": "24h", "label": "24 hour" },
+      { "value": "12h", "label": "12 hour" }
+    ] },
+    { "id": "gear-speed", "label": "Gear speed", "type": "range", "default": 45, "min": 0, "max": 120 },
+    { "id": "city-lights", "label": "City lights", "type": "range", "default": 70, "min": 0, "max": 100 },
+    { "id": "tick-sound", "label": "Soft tick sound", "type": "boolean", "default": false },
+    { "id": "output-volume", "label": "Output sound volume", "type": "range", "default": 35, "min": 0, "max": 100 }
+  ]
+}

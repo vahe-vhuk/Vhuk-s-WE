@@ -1,0 +1,29 @@
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #03080d;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#scene {
+  position: fixed;
+  inset: 0;
+}
+
+#hud {
+  position: fixed;
+  right: 3vw;
+  bottom: 3vh;
+  color: rgba(255, 255, 255, 0.42);
+  font-size: clamp(12px, 1.5vw, 20px);
+  font-weight: 600;
+  letter-spacing: 0;
+  pointer-events: none;
+}
+
+html.vhuk-paused #scene {
+  filter: saturate(0.55) brightness(0.75);
+}

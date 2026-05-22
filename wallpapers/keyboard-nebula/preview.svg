@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#07040d"/>
+  <defs>
+    <radialGradient id="a" cx="38%" cy="46%" r="52%">
+      <stop stop-color="#ff6bd6" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#ff6bd6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="b" cx="68%" cy="38%" r="45%">
+      <stop stop-color="#58e6ff" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#58e6ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#a)"/>
+  <rect width="640" height="360" fill="url(#b)"/>
+  <g fill="#ffffff" opacity="0.75">
+    <circle cx="86" cy="84" r="2"/>
+    <circle cx="152" cy="212" r="3"/>
+    <circle cx="280" cy="72" r="2"/>
+    <circle cx="382" cy="140" r="3"/>
+    <circle cx="540" cy="238" r="2"/>
+    <circle cx="460" cy="92" r="2"/>
+  </g>
+  <text x="44" y="170" fill="#ffffff" opacity="0.9" font-family="Segoe UI, Arial" font-size="86" font-weight="900">A K</text>
+  <text x="36" y="318" fill="#ffffff" font-family="Segoe UI, Arial" font-size="42" font-weight="800">Keyboard Nebula</text>
+</svg>

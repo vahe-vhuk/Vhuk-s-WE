@@ -1,0 +1,15 @@
+{
+  "id": "aurora-grid",
+  "title": "Aurora Grid",
+  "author": "Vhuk`s WE",
+  "description": "A soft aurora field over a moving perspective grid.",
+  "accent": "#18d6a4",
+  "settings": [
+    { "id": "primary-color", "label": "Primary color", "type": "color", "default": "#18d6a4" },
+    { "id": "secondary-color", "label": "Secondary color", "type": "color", "default": "#5b82ff" },
+    { "id": "aurora-intensity", "label": "Aurora intensity", "type": "range", "default": 70, "min": 10, "max": 120 },
+    { "id": "grid-speed", "label": "Grid speed", "type": "range", "default": 55, "min": 0, "max": 120 },
+    { "id": "show-grid", "label": "Show perspective grid", "type": "boolean", "default": true },
+    { "id": "sound-reactive", "label": "Microphone reactive", "type": "boolean", "default": false }
+  ]
+}

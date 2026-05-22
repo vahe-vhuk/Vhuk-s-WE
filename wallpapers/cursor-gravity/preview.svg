@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#03080d"/>
+  <defs>
+    <radialGradient id="g" cx="58%" cy="42%" r="55%">
+      <stop stop-color="#6fffe9" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#6fffe9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <g fill="#d9fff8" opacity="0.8">
+    <circle cx="120" cy="80" r="3"/>
+    <circle cx="180" cy="245" r="2"/>
+    <circle cx="295" cy="120" r="4"/>
+    <circle cx="396" cy="168" r="3"/>
+    <circle cx="460" cy="92" r="2"/>
+    <circle cx="522" cy="250" r="4"/>
+    <circle cx="232" cy="188" r="2"/>
+    <circle cx="346" cy="284" r="3"/>
+  </g>
+  <circle cx="392" cy="158" r="72" fill="none" stroke="#6fffe9" stroke-width="4" opacity="0.7"/>
+  <text x="36" y="318" fill="#ffffff" font-family="Segoe UI, Arial" font-size="42" font-weight="800">Cursor Gravity</text>
+</svg>
